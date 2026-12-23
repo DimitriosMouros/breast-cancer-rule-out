@@ -1,5 +1,7 @@
 # Safe rule-out of breast malignancy from nuclear morphology
 
+**Author:** Dimitrios Mouros · [GitHub](https://github.com/DimitriosMouros)
+
 **A model using 30 measurements of cell nuclei ruled out 93% of benign patients on a locked test set, but missed 1 of 42 cancers, just short of its 99% sensitivity target. A dataset this small can't show that such a rule-out is safe.**
 
 ![Every test patient and the rule-out cut-off](figures/04_test_rule_out.png)
