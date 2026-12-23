@@ -1,0 +1,9 @@
+model,features,mean AUC,spread (std)
+Logistic regression,error,0.929,0.028
+Logistic regression,mean,0.985,0.007
+Logistic regression,worst,0.991,0.011
+Logistic regression,all 30,0.994,0.007
+Random forest,error,0.941,0.021
+Random forest,mean,0.982,0.011
+Random forest,worst,0.983,0.014
+Random forest,all 30,0.988,0.01

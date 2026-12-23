@@ -1,0 +1,4 @@
+,cancers,cancers missed,sensitivity,benign,benign ruled out,specificity,AUC
+"SVM, all 30 (main)",42.0,1.0,0.976,72.0,67.0,0.931,0.996
+"Logistic regression, all 30",42.0,0.0,1.0,72.0,60.0,0.833,0.996
+"SVM, worst 10",42.0,0.0,1.0,72.0,24.0,0.333,0.997
